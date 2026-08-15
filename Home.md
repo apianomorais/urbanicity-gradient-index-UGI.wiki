@@ -1,4 +1,4 @@
-# 🌍 Urbanicity Gradient Index (UGI) – Bem-vindo / Welcome
+# 🌍 Urbanicity Gradient Index (UGI) – Welcome / Bem-vindo
 
 ---
 
