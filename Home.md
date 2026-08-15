@@ -66,7 +66,7 @@ Se você usar esta ferramenta em sua pesquisa, cite:
 
 ---
 
-## 🔗 Links Gerais / General Links
+## 🔗 General Links / Links Gerais
 
 - [Dataset](Dataset)
 - [Methodology](Methodology)
